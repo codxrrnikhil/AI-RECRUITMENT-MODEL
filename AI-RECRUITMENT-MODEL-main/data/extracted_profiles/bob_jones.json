@@ -1,0 +1,26 @@
+{
+  "name": "Bob Jones",
+  "skills": [
+    "Python"
+  ],
+  "normalized_skills": [
+    "Python"
+  ],
+  "canonical_to_raw_map": {
+    "Python": "Python"
+  },
+  "experience": [
+    {
+      "role": "Junior Developer",
+      "company": null,
+      "start_date": null,
+      "end_date": null,
+      "duration": "1 year",
+      "description": null
+    }
+  ],
+  "projects": [],
+  "education": [],
+  "certifications": [],
+  "achievements": []
+}
